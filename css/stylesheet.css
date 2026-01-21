@@ -87,7 +87,7 @@ a:hover {
 .snackbar-background {
 	background-color: #E7E7E7;
 }
-.bg-green {
+.bg-green, .bg-green-dv {
 	background-color: #34340C;
 }
 
@@ -116,6 +116,7 @@ a:hover {
 	text-align: center;
 	border-bottom: 3px rgba(255, 255, 255, 0.0) solid;
 	color: white;
+	text-decoration: none;
 }
 .nav-white:hover, .active-white {
 	border-bottom: 3px white solid;
@@ -130,6 +131,7 @@ a:hover {
     display: flex;
 	text-align: left;
 	border-bottom: 3px rgba(255, 255, 255, 0.0) solid;
+	text-decoration: none;
 }
 .nav-black:hover, .active-yellow {
 	border-bottom: 3px #EEAE0D solid;
@@ -185,7 +187,7 @@ a:hover {
     font-weight: 400;
     font-size: 100%;
 }
-.body-italic {
+.body-italic, figcaption {
 	font-family: "Open Sans", Arial, sans-serif;
     font-weight: 300;
     font-size: 100%;
