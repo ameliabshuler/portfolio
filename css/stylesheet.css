@@ -87,6 +87,10 @@ a:hover {
 .snackbar-background {
 	background-color: #E7E7E7;
 }
+/* Bullets written directly inside a snackbar (no <ul>) hang outside the box; indent them */
+.snackbar-background > li {
+	margin-left: 1.5rem;
+}
 .bg-green, .bg-green-dv {
 	background-color: #34340C;
 }
