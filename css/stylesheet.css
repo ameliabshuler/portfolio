@@ -56,7 +56,7 @@ a:hover {
 /* universal responsive */
 @media only screen and (max-width: 576px) {
     h1.header, .header{
-    font-family: 'futura-pt', arial, serif;
+    font-family: "Syne", Arial, sans-serif;
     font-weight: 600;
     font-style: italic;
     font-size: 120%;
