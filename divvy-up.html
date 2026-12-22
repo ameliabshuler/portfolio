@@ -57,261 +57,260 @@
 	</div>
 	</div>
 </section>
-	<!-- main section -->
-<section class="d-flex flex-sm-row col-12 mx-0 px-3 flex-column px-sm-0">
-	<!-- sidebar -->
-	<section class="col-md-3 justify-content-center align-items-start pt-5 pl-5 pr-1 position-sm-fixed">
-	<div class="row mb-3 mx-0 px-0">
-		<a href="#Overview" class="nav-black active-yellow justify-content-center pb-1">Overview</a>
-	</div>
-	<div class="row mb-3 mx-0">
-		<a href="#Experience" class="nav-black justify-content-center pb-1">Experience Design</a>
-	</div>
-	<div class="row mb-3 mx-0">
-	 	<a href="#Visual" class="nav-black justify-content-center pb-1">Visual Design</a>
-	</div>
-	<div class="row mb-3 mx-0">
-	 	<a href="#AI" class="nav-black justify-content-center pb-1">AI &amp; Machine Learning</a>
+	<!-- main section: laid out like the case-study deck (one "slide" per section) -->
+<main class="deck pb-5 mb-5">
+
+	<!-- hero -->
+	<section class="deck-slide">
+	<div class="row align-items-center">
+		<div class="col-lg-6 mb-4 mb-lg-0">
+			<img src="assets/case-studies/DivvyUp%201.jpg" alt="DivvyUp app cover" class="w-100 deck-img deck-img-hero">
+		</div>
+		<div class="col-lg-5 offset-lg-1">
+			<h1 class="deck-title">DivvyUp App</h1>
+			<p class="deck-lead">A pet-project phone app for splitting restaurant bills, using optical character recognition (OCR) to read the receipt.</p>
+			<!-- TODO: add the project year/length -->
+			<p class="deck-meta">B2C App Design<br>Pet project</p>
+			<ul class="deck-team">
+				<li class="is-me"><span class="deck-team-icon"><i class="fas fa-user"></i></span>Me, Product Designer</li>
+				<li><span class="deck-team-icon"><i class="fas fa-user"></i></span>UI-focused Product Designer</li>
+				<!-- TODO: the old page said both "five" and "four" iOS engineers; add the right number -->
+				<li><span class="deck-team-icon"><i class="fas fa-user"></i></span>iOS Engineers</li>
+				<li><span class="deck-team-icon"><i class="fas fa-user"></i></span>Android Developer</li>
+			</ul>
+		</div>
 	</div>
 	</section>
-	<!-- content -->
-	<section class="col-md-8 px-sm-1 px-2 pt-3">
-	<!-- header -->
-	<p class="page-header mb-1">DivvyUp</p>
-	<p class="body mb-4">Pet Project phone app for splitting dining bills utilizing AI models and optimal character recognition (OCR)</p>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- chips -->
-	<div class="col-12 row mt-3 mb-4 py-0 mr-2">
-		<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0">product-strategy</p>
-	</div>
-	<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0 my-0">start-ups</p>
-	</div>
-	<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0 my-0">branding</p>
-	</div>
-	<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0 my-0">app-design</p>
-	</div>
-	<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0 my-0">collaboration</p>
-	</div>
-	<div class="chip-background align-items-center mr-2">
-		<p class="chip-text py-1 px-3 mb-0 my-0">high-fidelity-mockup</p>
-	</div>
+
+	<!-- summary overview -->
+	<section class="deck-slide mb-5 mt-5" id="overview">
+	<div class="row">
+		<div class="col-lg-5">
+			<h2 class="deck-heading">Summary Overview</h2>
+			<p class="deck-body">Every time my friends and I went out to eat in a large group, one person paid and <b>everyone else had to pay them back</b>.</p>
+			<p class="deck-body">We built a spreadsheet to split the cost, but since we were all developers and designers, we wanted to make an app. I designed the Android and iOS flows, worked on the branding, and helped gather data for a receipt-reading model.</p>
 		</div>
-	<!-- Overview -->
-	<div class="mb-4">
-		<p class="section-header mb-1" id="Overview">Overview</p>
-		<p class="body"><u>Background</u></p>
-		<p class="body d-inline">Everytime my friends and I went out to eat in a large group, we had the problem of how to split the bill. One person would pay, and we would pay back that person. We developed a spreadsheet that would split the cost, but since we were all developers and designers, we wanted to make an app.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-1.jpg" alt="Excel spreadsheet dividing costs; original proof of concept" class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Original idea: using a spreadsheet and manually inputting prices for others to choose their consumed items.</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="body"><u>Challenge</u></p>
-		<p class="body d-inline">Create an app that allows person A to pay the bill, persons B-F to select what they ordered, calculate their cost, and select a payment method to repay person A.</p>
-	</div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="body"><u>My Role</u></p>
-		<p class="body d-inline">I worked with a UI-focused product designer, five iOS engineers, and an android developer.</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- Discovery -->
-	<div class="mb-4">
-		<p class="section-header mb-1" id="Experience">Experience Design</p>
-		<p class="body"><u>Creating an MVP</u></p>
-		<p class="body d-inline">As we were a team with few resources, we wanted to create a minimal viable product (MVP) for our app. The core problem was that the ‘party host’, or person who paid, needed to know how much the other ‘party attendees’ owed. Our initial target audience was four or more party members who were looking to calculate the cost of eating or drinking outside the home. </p>
-	</div>
-	<!-- image -->
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-2.jpg" alt="Primary payee flow in low-fidelity wireframing. Designing collaboratively with developers." class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Collaborative process design in FigJam</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="body"><u>Defining Requirements</u></p>
-		<p class="body d-inline">There is always a difference between the ideal state, and what your first iteration will be. Dreaming big, we wanted to incorporate optical character recognition (OCR) to read the receipt and generate a list of items and their cost.
-		</p>
-		<p class="body d-inline">
-		Additionally, we wanted the ‘host’ of the party (the person who paid the bill) to be able to select their friends and invite them to select what they ate. This would mean accounts for the host and all party members.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-3.jpg" alt="Low-fidelity wireframes of 'all party members' flow." class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Collaborative process design in FigJam</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="section-header mb-1" id="Visual">Visual Design</p>
-		<p class="body"><u>Logo and Branding </u></p>
-		<p class="body d-inline">The developers wanted to be involved in branding and choosing the name. Together, we picked ‘divvy up’ as it represented the concept well, and did not already have associated products. The other designer and myself iterated and came up with 10-15 concepts we brought to the team informally, narrowing it to 2-3 designs. We iterated and combined some of these designs and decided on one final logo.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-4.jpg" alt="Design iteration exploration. 60+ logo design concepts side-by-side with six designs selected out of initial round." class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Round one of iteration on logo design.</p>
-	</div>
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-5.jpg" alt="Design iteration refinement. Converged based on favorites from first round." class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Round two of iteration on logo design.</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- Synthesis -->
-	<div class="mb-4">
-		<p class="body d-inline">In parallel, we tested the concepts with color palettes. While financial apps like mint, split, and cashapp used green, some such as venmo used blue, and food-ordering apps such as grubhub used orange. Because the name ‘DivvyUp’ was related to finances, we ultimately chose orange to align with food apps.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4">
-			<img src="assets/divvyup/DivvyUp-6.jpg" alt="Color applied to logo design. Chose from competitors and peers in the space - venmo, mint, grubhub, cashapp, zelle, etc." class="w-100 my-2 border-black">
-	</div>
-	<!-- image caption -->
-	<div class="mb-4">
-		<p class="body-italic">Various color palettes applied to logo design.</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- Ideation -->
-	<div class="mb-4">
-		<p class="body"><u>Android Designs</u></p>
-		<p class="body d-inline">With one Android developer and four iOS developers on the team, we chose to prioritize Android development first. Android's use of the Material Design system provided a wealth of out-of-the-box components that streamlined the design process. To ensure a consistent experience across both platforms, we opted to design around the Material first, allowing us to align the iOS experience with the constraints and components of Material Design. This approach facilitated uniformity while leveraging Android's robust design framework.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4 row justify-content-center mx-0">
-		<div class="col-md-2 col-6 ml-0 pl-0">	
-		<img src="assets/divvyup/Android - 1.jpg" alt="Start a new party screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 2.jpg" alt="Add members to your party screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 3.jpg" alt="Take a photo or select from photos a picture of your receipt screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 4.jpg" alt="Photo gallery screen." class="border-black mw-100">
+		<div class="col-lg-6 offset-lg-1">
+			<figure class="deck-figure">
+				<img src="assets/divvyup/DivvyUp-1.jpg" alt="Excel spreadsheet dividing costs; original proof of concept" class="w-100 deck-diagram">
+				<figcaption>The original idea: a spreadsheet where we typed in prices and everyone picked what they ate.</figcaption>
+			</figure>
 		</div>
 	</div>
-	<div class="mb-4 row justify-content-center mx-0">
-		<div class="col-md-2 col-6 ml-0 pl-0">	
-		<img src="assets/divvyup/Android - 5.jpg" alt="Take a photo screen." class="border-black mw-100">
+	</section>
+
+	<!-- why it mattered + outcome -->
+	<section class="deck-slide mb-5 mt-5">
+		<h2 class="deck-heading">Why this Project Mattered</h2>
+		<ul class="deck-icon-list">
+			<li><i class="fas fa-receipt"></i><span>Splitting a group bill meant one person paying and <b>chasing everyone else</b> for their share</span></li>
+			<li><i class="fas fa-table"></i><span>Our spreadsheet worked, but <b>typing in every price by hand</b> was slow</span></li>
+			<li><i class="fas fa-users"></i><span>We were a <b>small team with few resources</b>, so we had to focus on an MVP</span></li>
+			<li><i class="fas fa-robot"></i><span>Receipt-reading (OCR) tools were <b>only about 75% accurate</b></span></li>
+		</ul>
+	</section>
+	<section class="deck-slide mb-5 mt-5">
+		<h2 class="deck-heading mt-5">Outcome</h2>
+		<ul class="deck-icon-list">
+			<li><i class="fas fa-mobile-alt"></i><span>Designed the party host flow for <b>both Android and iOS</b></span></li>
+			<li><i class="fas fa-palette"></i><span>Created the <b>DivvyUp name, logo and colors</b> with the whole team</span></li>
+			<li><i class="fas fa-edit"></i><span>Designed an <b>editable receipt review</b> so users could fix OCR errors</span></li>
+			<li><i class="fas fa-database"></i><span>Built a <b>receipt dataset</b> to train our own model</span></li>
+		</ul>
+	</section>
+
+	<!-- problem space -->
+	<section class="deck-slide mb-5 mt-5" id="problem">
+	<div class="row">
+		<div class="col-lg-6">
+			<h2 class="deck-heading">Problem Space</h2>
+			<p class="deck-label">User Problem</p>
+			<p class="deck-body">The person who paid (the "party host") needed to know how much everyone else owed.</p>
+			<p class="deck-label">Technical Problem</p>
+			<p class="deck-body">OCR tools of the time struggled to read receipts reliably.</p>
+			<p class="deck-label">Team Problem</p>
+			<p class="deck-body">With few resources, we had to separate the ideal app from a first version we could ship.</p>
 		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 6.jpg" alt="Confirm photo choice screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 7.jpg" alt="Loading screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/Android - 8.jpg" alt="Review OCR receipt information screen." class="border-black mw-100">
-		</div>
-	</div>
-	<!-- image caption -->
-	<div class="mb-4 row justify-content-around mx-0 px-0">
-		<p class="body-italic col-12">‘Party Host’ party creation flow in Android.</p>
-	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="body"><u>iOS Design</u></p>
-		<p class="body d-inline">While I have worked in iOS before, this was my first time designing without an existing design system. To make things easier on the developers, we started with Android since material has stricter components, and then switched to iOS once the basic flows were complete. Components such as inputs, action sheets, and alerts were available out of the box, the edit receipt view required custom components.</p>
-	</div>
-	<!-- image -->
-	<div class="mb-4 row justify-content-center mx-0">
-		<div class="col-md-2 col-6 ml-0 pl-0">	
-		<img src="assets/divvyup/iOS - 1.jpg" alt="Start a new party screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 2.jpg" alt="Add members to your party screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 3.jpg" alt="Take a photo or select from photos a picture of your receipt screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 4.jpg" alt="Photo gallery screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">	
-			<img src="assets/divvyup/iOS - 5.jpg" alt="Take a photo screen." class="border-black mw-100">
+		<div class="col-lg-5 offset-lg-1 d-flex align-items-center">
+			<div class="deck-callout w-100">
+				<p class="deck-label">Design Challenge</p>
+				<p class="deck-body mb-0">Create an app that lets one person pay the bill, everyone else select what they ordered and see their cost, and choose how to pay the host back.</p>
+			</div>
 		</div>
 	</div>
-	<div class="mb-4 row justify-content-center mx-0">
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 6.jpg" alt="Confirm photo choice screen." class="border-black mw-100">
+	</section>
+
+	<!-- creating an MVP -->
+	<section class="deck-slide mb-5 mt-5" id="mvp">
+	<div class="row">
+		<div class="col-lg-5">
+			<h2 class="deck-heading">Creating an MVP</h2>
+			<p class="deck-body">As a team with few resources, we wanted a minimum viable product (MVP).</p>
+			<p class="deck-body">The core problem was that the party host needed to know how much the other party members owed. Our first target audience was groups of four or more eating or drinking out.</p>
 		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 7.jpg" alt="Loading screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 8.jpg" alt="Review OCR receipt information screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 9.jpg" alt="Review OCR receipt information screen." class="border-black mw-100">
-		</div>
-		<div class="col-md-2 col-6 ml-0 pl-0">
-			<img src="assets/divvyup/iOS - 10.jpg" alt="Review OCR receipt information screen." class="border-black mw-100">
+		<div class="col-lg-6 offset-lg-1">
+			<figure class="deck-figure">
+				<img src="assets/divvyup/DivvyUp-2.jpg" alt="Primary payee flow in low-fidelity wireframing, designed collaboratively with developers" class="w-100 deck-diagram">
+				<figcaption>Designing the host flow together with developers in FigJam.</figcaption>
+			</figure>
 		</div>
 	</div>
-	<!-- image caption -->
-	<div class="mb-4 row justify-content-around mx-0">
-		<p class="body-italic col-12">‘Party Host’ party creation flow in iOS.</p>
+	</section>
+
+	<!-- defining requirements -->
+	<section class="deck-slide mb-5 mt-5">
+	<div class="row">
+		<div class="col-lg-5">
+			<h2 class="deck-heading">Defining Requirements</h2>
+			<p class="deck-body">There's always a gap between the ideal app and the first version. Dreaming big, we wanted:</p>
+			<ul class="deck-list">
+				<li><b>OCR</b> to read the receipt and list each item and its cost</li>
+				<li>the host to <b>invite friends</b> to select what they ate, which meant accounts for the host and every party member</li>
+			</ul>
+		</div>
+		<div class="col-lg-6 offset-lg-1">
+			<figure class="deck-figure">
+				<img src="assets/divvyup/DivvyUp-3.jpg" alt="Low-fidelity wireframes of the 'all party members' flow" class="w-100 deck-diagram">
+				<figcaption>Low-fidelity wireframes of the party member flow, made in FigJam.</figcaption>
+			</figure>
+		</div>
 	</div>
-	<!-- divider -->
-	<div class="divider mb-4"></div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="section-header mb-1" id="AI">AI and Machine Learning</p>
-		<p class="body"><u>Exploring External Technologies</u></p>
-		<p class="body d-inline">At the time, optical character recognition (OCR) tools were limited and did not function very well, specifically when it came to receipts. We ran a few tests with existing tools and found they were 75% accurate, which influenced our design. Instead of relying too heavily on the OCR tool, we allowed the user to edit the extraction to correct any errors.</p>
+	</section>
+
+	<!-- logo and branding -->
+	<section class="deck-slide mb-5 mt-5" id="branding">
+	<div class="row">
+		<div class="col-lg-5">
+			<h2 class="deck-heading">Logo and Branding</h2>
+			<p class="deck-body">The developers wanted a say in the branding and name. Together we picked "DivvyUp": it described the concept well and no other product used it.</p>
+			<p class="deck-body">The other designer and I sketched 10&ndash;15 concepts, narrowed them to 2&ndash;3 with the team, then combined the favorites into one final logo.</p>
+		</div>
+		<div class="col-lg-6 offset-lg-1">
+			<figure class="deck-figure mb-4">
+				<img src="assets/divvyup/DivvyUp-4.jpg" alt="Logo exploration: many logo concepts side by side, with six selected from the first round" class="w-100 deck-diagram">
+				<figcaption>Round one of logo iteration.</figcaption>
+			</figure>
+			<figure class="deck-figure">
+				<img src="assets/divvyup/DivvyUp-5.jpg" alt="Logo refinement, converging on favorites from the first round" class="w-100 deck-diagram">
+				<figcaption>Round two of logo iteration.</figcaption>
+			</figure>
+		</div>
 	</div>
-	<!-- 3 images 
-	<div class="mb-4">
-	<div class="row justify-content-around mx-0">
-		<img src="assets/global-ci/Global-CI-branding-options_Page_01.jpg" alt="Client decks to choose colors, fonts, and button styles." class="w-100 border-black">
+	</section>
+
+	<!-- color -->
+	<section class="deck-slide mb-5 mt-5">
+	<div class="row">
+		<div class="col-lg-5">
+			<h2 class="deck-heading">Choosing a Color</h2>
+			<p class="deck-body">In parallel, we tested the logo concepts with color palettes.</p>
+			<p class="deck-body">Finance apps like Mint and Cash App used green and Venmo used blue, while food-ordering apps like Grubhub used orange. The name already pointed to money, so we chose <b>orange</b> to connect DivvyUp with food.</p>
+		</div>
+		<div class="col-lg-6 offset-lg-1">
+			<figure class="deck-figure">
+				<img src="assets/divvyup/DivvyUp-6.jpg" alt="Color palettes applied to the logo, drawn from competitors and peers such as Venmo, Mint, Grubhub, Cash App and Zelle" class="w-100 deck-diagram">
+				<figcaption>Color palettes applied to the logo.</figcaption>
+			</figure>
+		</div>
 	</div>
+	</section>
+
+	<!-- android designs -->
+	<section class="deck-slide mb-5 mt-5" id="android">
+		<h2 class="deck-heading">Android Designs</h2>
+		<div class="row">
+			<div class="col-lg-8">
+				<p class="deck-body">We designed for Android first. Material Design offered many ready-made components, which sped up design. Designing around Material first also let us align the iOS experience with the same components and constraints, so both platforms stayed consistent.</p>
+			</div>
+		</div>
+		<figure class="deck-figure">
+			<div class="deck-gallery">
+				<img src="assets/divvyup/Android%20-%201.jpg" alt="Android: start a new party screen">
+				<img src="assets/divvyup/Android%20-%202.jpg" alt="Android: add members to your party screen">
+				<img src="assets/divvyup/Android%20-%203.jpg" alt="Android: take or choose a photo of your receipt screen">
+				<img src="assets/divvyup/Android%20-%204.jpg" alt="Android: photo gallery screen">
+				<img src="assets/divvyup/Android%20-%205.jpg" alt="Android: take a photo screen">
+				<img src="assets/divvyup/Android%20-%206.jpg" alt="Android: confirm photo choice screen">
+				<img src="assets/divvyup/Android%20-%207.jpg" alt="Android: loading screen">
+				<img src="assets/divvyup/Android%20-%208.jpg" alt="Android: review OCR receipt information screen">
+			</div>
+			<figcaption>The party host's party creation flow on Android.</figcaption>
+		</figure>
+	</section>
+
+	<!-- iOS designs -->
+	<section class="deck-slide mb-5 mt-5" id="ios">
+		<h2 class="deck-heading">iOS Designs</h2>
+		<div class="row">
+			<div class="col-lg-8">
+				<p class="deck-body">I'd worked in iOS before, but this was my first time designing without an existing design system. Once the basic flows were done on Android, we moved to iOS. Inputs, action sheets and alerts came out of the box, but the edit receipt view needed <b>custom components</b>.</p>
+			</div>
+		</div>
+		<figure class="deck-figure">
+			<div class="deck-gallery">
+				<img src="assets/divvyup/iOS%20-%201.jpg" alt="iOS: start a new party screen">
+				<img src="assets/divvyup/iOS%20-%202.jpg" alt="iOS: add members to your party screen">
+				<img src="assets/divvyup/iOS%20-%203.jpg" alt="iOS: take or choose a photo of your receipt screen">
+				<img src="assets/divvyup/iOS%20-%204.jpg" alt="iOS: photo gallery screen">
+				<img src="assets/divvyup/iOS%20-%205.jpg" alt="iOS: take a photo screen">
+				<img src="assets/divvyup/iOS%20-%206.jpg" alt="iOS: confirm photo choice screen">
+				<img src="assets/divvyup/iOS%20-%207.jpg" alt="iOS: loading screen">
+				<img src="assets/divvyup/iOS%20-%208.jpg" alt="iOS: confirm the receipt photo screen">
+				<img src="assets/divvyup/iOS%20-%209.jpg" alt="iOS: scanning receipt loading screen">
+				<img src="assets/divvyup/iOS%20-%2010.jpg" alt="iOS: edit line items screen, showing the scanned receipt above the extracted items">
+			</div>
+			<figcaption>The party host's party creation flow on iOS.</figcaption>
+		</figure>
+	</section>
+
+	<!-- AI and machine learning -->
+	<section class="deck-slide mb-5 mt-5" id="ai">
+	<div class="row">
+		<div class="col-lg-6">
+			<h2 class="deck-heading">AI and Machine Learning</h2>
+			<p class="deck-body mb-1"><u>Exploring external tools</u></p>
+			<p class="deck-body">At the time, OCR tools struggled with receipts. In our tests they were <b>about 75% accurate</b>. So instead of relying on the tool, we let users <b>edit what it extracted</b> to fix any errors.</p>
+			<p class="deck-body mb-1"><u>Gathering a dataset</u></p>
+			<p class="deck-body">We also looked at training our own model. I collected receipts from all kinds of restaurants, online and my own, so the model could learn many formats. After that first training, user-uploaded receipts would keep improving it.</p>
+		</div>
+		<div class="col-lg-5 offset-lg-1 d-flex align-items-center">
+			<img src="assets/divvyup/iOS%20-%2010.jpg" alt="iOS Edit Line Items screen: the scanned receipt sits above the extracted items so users can check and correct them" class="deck-phone">
+		</div>
 	</div>
-	image caption -->
-	<!-- Phase Two -->
-	<div class="mb-4">
-		<p class="body"><u>Gathering a Dataset</u></p>
-		<p class="body d-inline">Additionally, we investigated building our own data model which meant gathering a dataset. I scoured the internet for receipts from all types of restaurants, collected my own receipts, and stored them in a Google drive specifically for this project. We needed a wide set of receipt types and formats to be able to train the model; additionally, after the initial training the model would continue to get better from user-uploaded receipts.</p>
+	</section>
+
+	<!-- product strategy -->
+	<section class="deck-slide mb-5 mt-5" id="impact">
+	<div class="row">
+		<div class="col-lg-6">
+			<h2 class="deck-heading">Product Strategy</h2>
+			<p class="deck-body">In the end, the project faded out, as most pet projects do.</p>
+			<p class="deck-body">A main reason was that there were <b>few ways to make money</b> to cover hosting and production costs. Charging for the app would have been a high barrier to adoption. Payment integrations like Zelle, Venmo or Cash App could have brought in income, but only once the product was established.</p>
+		</div>
+		<div class="col-lg-5 offset-lg-1 d-flex align-items-center">
+			<img src="assets/divvyup/product-strategy.jpg" alt="Stacks of coins on top of paper money" class="w-100 deck-img">
+		</div>
 	</div>
-	<!-- text -->
-	<div class="mb-4">
-		<p class="body"><u>Product Strategy &amp; Profitability</u></p>
-		<p class="body d-inline">In the end the project faded out, as most pet projects do. One main driver was that there were few ways to monetize the product in the future to offset hosting and production costs. Requiring users to pay to purchase the app meant a high barrier to adoption; integration with payment tools like Zelle, Venmo, or Cashapp could’ve generated income, but only once the product was established.</p>
+	</section>
+
+	<!-- what I learned -->
+	<section class="deck-slide mb-5 mt-5" id="learned">
+	<div class="row">
+		<div class="col-lg-6">
+			<h2 class="deck-heading">What I Learned</h2>
+			<!-- TODO copy: personal reflection; drafted from the case study -->
+			<p class="deck-body">When a technology is unreliable, design so people can correct it rather than depending on it.</p>
+			<p class="deck-body">Designing around one platform's components first made it easier to keep Android and iOS consistent.</p>
+			<p class="deck-body">And a product needs a path to cover its costs, even when it starts as a side project.</p>
+		</div>
+		<div class="col-lg-5 offset-lg-1 d-flex align-items-center">
+			<img src="assets/what-i-learned.jpg" alt="A hand holding up a sketch of a light bulb in front of a wall of hand-drawn diagrams" class="w-100 deck-img">
+		</div>
 	</div>
-</section>
-</section>	<!-- contact me section -->
+	</section>
+
+</main>
+<!-- contact me section -->
 <div class="bg-yellow py-5" id="Contact">
 	<!-- research planning section -->
 	<div class="d-flex flex-row flex-wrap  justify-content-between align-items-center px-md-5 mx-md-5 mx-3">
@@ -339,5 +338,6 @@
 	</div>
 </section>
 <script src="js/portfolio-home.js"></script>
+<script src="js/lightbox.js"></script>
 </body>
 </html>

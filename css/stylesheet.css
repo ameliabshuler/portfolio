@@ -8,38 +8,26 @@ html {
 body {
 	color: #000000;
 }
-h1, h2 {
-    color: inherit;
-	font-family: inherit;
-	font-size: inherit;
-}
 h1 {
-	font-family: "Syne", Arial, sans-serif;
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
     font-weight: 600;
-    font-size: 375%;
-    display: flex;
-	letter-spacing: .2px;
+    font-size: 475%;
 }
 h2 {
-	font-family: "Syne", Georgia, serif;
-    font-weight: 700;
-    font-style: bold italic;
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
+    font-weight: 600;
     font-size: 150%;
     display: flex;
 }
 h3 {
-	font-family: "Syne", Arial, sans-serif;
-    font-weight: 400;
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
+    font-weight: 600;
     font-size: 120%;
     display: flex;
 }
-a {
-	font-family: "Syne", Arial, sans-serif;
-    font-weight: 400;
-    font-size: 100%;
-}
+
 p {
-	font-family: "Syne", Arial, sans-serif;
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
     font-weight: 400;
     font-size: 120%;
 	margin-bottom: 0rem !important;
@@ -56,7 +44,7 @@ a:hover {
 /* universal responsive */
 @media only screen and (max-width: 576px) {
     h1.header, .header{
-    font-family: "Syne", Arial, sans-serif;
+    font-family: "League Gothic", "Arial Narrow", sans-serif;
     font-weight: 600;
     font-style: italic;
     font-size: 120%;
@@ -172,6 +160,7 @@ a:hover {
 }
 .text-white {
 		color: white;
+		font-size: 350%;
 }
 /* 12.8px regular */
 .chip-text {
@@ -392,4 +381,433 @@ background-color: #EEAE0D;
 	.landing-nav { gap: 24px; padding: 32px 24px; flex-wrap: wrap; }
 	.landing-paths { grid-template-columns: 1fr; }
 	.landing-card { aspect-ratio: auto; padding: 48px 24px; }
+}
+
+/* ===== deck-style case study (licensing-platform.html) =====
+   Mirrors the case-study slide deck: League Gothic headings, Syne body,
+   text left / visual right, short yellow rule under each section. */
+.deck {
+	--deck-ink: #1A1A1A;
+	--deck-muted: #9A9A9A;
+	--deck-line: #E2E2E2;
+	--deck-yellow: #EEAE0D;
+	--deck-purple: #34340C;
+	--deck-purple-bg: #d6d6ce;
+	--deck-green-bg: #EEF8EE;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 32px;
+	color: var(--deck-ink);
+}
+.deck p, .deck li, .deck figcaption {
+	font-family: "Syne", Arial, sans-serif;
+}
+.deck-slide {
+	padding-top: 120px;
+}
+.deck-rule {
+	width: 40%;
+	margin-top: 120px;
+	border-top: 1px solid var(--deck-yellow);
+}
+.deck-title {
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
+	font-weight: 700;
+	font-size: clamp(2.75rem, 4.5vw, 3.5rem);
+	line-height: 1.05;
+	letter-spacing: 0.01em;
+	margin-bottom: 1.25rem;
+}
+.deck-heading {
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
+	font-weight: 700;
+	font-size: clamp(2rem, 3vw, 2.25rem);
+	line-height: 1.05;
+	letter-spacing: 0.01em;
+	margin-bottom: 1.5rem;
+}
+.deck-lead {
+	font-size: 1.15rem;
+	line-height: 1.6;
+	margin-bottom: 2rem !important;
+}
+.deck-meta {
+	font-size: 1.15rem;
+	line-height: 1.5;
+	margin-bottom: 1.5rem !important;
+}
+.deck-body {
+	font-size: 1.05rem;
+	font-weight: 400;
+	line-height: 1.65;
+	margin-bottom: 1.25rem !important;
+}
+/* Syne bold reads oddly, so emphasis is italic instead */
+.deck b, .deck strong {
+	font-weight: 400;
+	font-style: italic;
+}
+/* offset yellow box behind italic text: shifted right and down, not centred */
+.deck b, .deck strong, .deck em, .deck i:not([class*="fa"]) {
+	padding: 0 0.25em;
+	margin: 0 -0.25em;
+	background-image: linear-gradient(#EEAE0D60, #EEAE0D60);
+	background-repeat: no-repeat;
+	background-size: calc(100% - 0.15em) 65%;
+	background-position: right bottom;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+.deck-label {
+	width: fit-content;
+}
+
+.deck-label {
+	font-size: 1rem;
+	font-weight: 600;
+	margin-bottom: 0.15rem !important;
+	text-decoration: underline;
+}
+/* small round bullets, tight spacing */
+.deck-list {
+	padding-left: 1.25rem;
+	margin-bottom: 1.25rem;
+}
+.deck-list li {
+	font-size: 1.05rem;
+	line-height: 1.65;
+}
+ul.deck-list li::marker {
+	font-size: 0.8em;
+}
+/* icon + sentence rows (Why it mattered / Outcome) */
+.deck-icon-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.deck-icon-list li {
+	display: flex;
+	align-items: flex-start;
+	gap: 1rem;
+	font-size: 1.1rem;
+	line-height: 1.5;
+	margin-bottom: 1.4rem;
+}
+.deck-icon-list svg, .deck-icon-list i {
+	flex: 0 0 1.25rem;
+	width: 1.25rem;
+	height: 1.15rem;
+	font-size: 1.15rem;
+	/* centre the icon on the first line of text: (line 1.65rem - icon 1.15rem) / 2 */
+	margin-top: 0.25rem;
+	color: var(--deck-ink);
+}
+/* team list in the hero: you in dark, others greyed */
+.deck-team {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+.deck-team li {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	font-size: 1rem;
+	color: var(--deck-muted);
+	margin-bottom: 0.6rem;
+}
+.deck-team-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.5rem;
+	height: 1.5rem;
+	border-radius: 50%;
+	background-color: #E0E0E0;
+	color: white;
+	font-size: 0.7rem;
+}
+.deck-team li.is-me {
+	color: var(--deck-ink);
+}
+.deck-team li.is-me .deck-team-icon {
+	background-color: #34340C;
+}
+/* images */
+.deck-img {
+	border-radius: 20px;
+	object-fit: cover;
+}
+.deck-img-hero {
+	aspect-ratio: 1 / 1;
+}
+.deck-figure {
+	margin: 0;
+}
+.deck-diagram {
+	border: 1px solid var(--deck-line);
+	border-radius: 4px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+.deck-figure figcaption {
+	font-size: 0.9rem;
+	font-style: italic;
+	margin-top: 0.75rem;
+}
+/* design challenge call-out */
+.deck-callout {
+	border-left: 3px solid var(--deck-yellow);
+	padding: 0.5rem 0 0.5rem 1.5rem;
+}
+/* three design options */
+.deck-option {
+	border: 1px solid var(--deck-line);
+	border-radius: 12px;
+	padding: 1.5rem;
+}
+.deck-option-chosen {
+	border-color: var(--deck-purple);
+	box-shadow: 0 0 0 1px var(--deck-purple);
+}
+.deck-tag {
+	display: inline-block;
+	margin-left: 0.5rem;
+	padding: 0.1rem 0.6rem;
+	border-radius: 32px;
+	background-color: var(--deck-purple-bg);
+	font-size: 0.8rem;
+	font-weight: 400;
+	vertical-align: middle;
+}
+/* license entity diagram */
+.deck-entities {
+	position: relative;
+	padding-right: 38%;
+}
+.deck-entity-outer {
+	background-color: var(--deck-green-bg);
+	border: 2px solid var(--deck-purple);
+	padding: 1.25rem;
+}
+.deck-entity-name {
+	font-size: 1.25rem;
+	margin-bottom: 1.25rem !important;
+}
+.deck-entity-inner {
+	font-family: "Syne", Arial, sans-serif;
+	font-size: 1.1rem;
+	background-color: var(--deck-purple-bg);
+	border: 2px solid var(--deck-purple);
+	padding: 1.1rem 1rem;
+	margin-top: 0.85rem;
+}
+.deck-entity-q {
+	position: absolute;
+	right: 0;
+	width: 36%;
+	font-size: 1.1rem;
+	line-height: 1.35;
+}
+/* platform merge diagram (reuses the entity box styles) */
+.deck-merge-row {
+	display: flex;
+	gap: 1rem;
+}
+.deck-merge-box {
+	flex: 1;
+	margin-top: 0;
+	text-align: center;
+}
+.deck-merge-result {
+	text-align: center;
+}
+.deck-merge .deck-entity-name {
+	margin-bottom: 0.35rem !important;
+}
+.deck-merge-sub {
+	font-family: "Syne", Arial, sans-serif;
+	font-size: 0.95rem;
+	line-height: 1.35;
+	margin-bottom: 0;
+}
+.deck-merge-arrow {
+	font-size: 2rem;
+	line-height: 1;
+	text-align: center;
+	color: var(--deck-purple);
+	margin: 0.75rem 0;
+}
+/* phone-screen gallery (DivvyUp) */
+.deck-gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+	gap: 1rem;
+	margin-bottom: 0.75rem;
+}
+.deck-gallery img {
+	width: 100%;
+	border: 1px solid var(--deck-ink);
+}
+/* a single phone screen beside text */
+.deck-phone {
+	display: block;
+	max-width: 260px;
+	margin: 0 auto;
+	border: 1px solid var(--deck-ink);
+}
+/* interview quotes */
+.deck-quote {
+	font-family: "Syne", Arial, sans-serif;
+	font-style: italic;
+	font-size: 1rem;
+	line-height: 1.45;
+	border-left: 4px solid var(--deck-yellow);
+	padding-left: 0.85rem;
+	margin-bottom: 1rem;
+}
+/* persona cards */
+.deck-persona-icon {
+	width: 64px;
+	height: auto;
+	margin-bottom: 0.75rem;
+}
+.deck-entity-q1 { top: 1.35rem; }
+.deck-entity-q2 { top: 10.6rem; }
+@media only screen and (max-width: 991px) {
+	.deck-slide { padding-top: 80px; }
+	.deck-rule { margin-top: 80px; }
+	.deck-figure { margin-top: 1.5rem; }
+	.deck-entities { margin-top: 1rem; }
+}
+@media only screen and (max-width: 576px) {
+	.deck { padding: 0 20px; }
+	.deck-rule { width: 60%; }
+	.deck-entities { padding-right: 0; }
+	.deck-entity-q { position: static; width: auto; margin-top: 0.75rem; }
+	.deck-merge-row { flex-direction: column; }
+	.deck-arrow { display: none; }
+}
+
+/* full-screen image viewer (js/lightbox.js) */
+.lightbox-trigger {
+	cursor: zoom-in;
+}
+.lightbox-trigger:focus-visible {
+	outline: 3px solid #EEAE0D;
+	outline-offset: 3px;
+}
+body.lightbox-open {
+	overflow: hidden;
+}
+.lightbox {
+	position: fixed;
+	inset: 0;
+	z-index: 2000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba(20, 20, 8, 0.92);
+	padding: 3.5rem 4.5rem;
+	cursor: zoom-out;
+}
+.lightbox[hidden] {
+	display: none;
+}
+.lightbox-figure {
+	margin: 0;
+	max-width: 100%;
+	max-height: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.lightbox-img {
+	max-width: 100%;
+	max-height: calc(100vh - 9rem);
+	object-fit: contain;
+	background-color: #fff;
+	cursor: default;
+}
+.lightbox-caption {
+	font-family: "Syne", Arial, sans-serif;
+	color: #fff;
+	font-size: 0.95rem;
+	text-align: center;
+	margin-top: 0.85rem;
+	max-width: 60rem;
+	cursor: default;
+}
+.lightbox-caption a {
+	color: #FFEA99;
+	text-decoration: underline;
+}
+.lightbox-close,
+.lightbox-nav {
+	position: absolute;
+	background: none;
+	border: 0;
+	color: #fff;
+	line-height: 1;
+	cursor: pointer;
+	padding: 0.25rem 0.75rem;
+}
+.lightbox-close {
+	top: 0.75rem;
+	right: 1rem;
+	font-size: 2.75rem;
+}
+.lightbox-nav {
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 4rem;
+}
+.lightbox-prev { left: 0.5rem; }
+.lightbox-next { right: 0.5rem; }
+.lightbox-close:hover,
+.lightbox-nav:hover,
+.lightbox-close:focus-visible,
+.lightbox-nav:focus-visible {
+	color: #EEAE0D;
+	outline: none;
+}
+@media only screen and (max-width: 576px) {
+	.lightbox { padding: 3.5rem 0.75rem; }
+	.lightbox-nav { top: auto; bottom: 0.5rem; transform: none; font-size: 3rem; }
+}
+
+/* disabled-button illustration (HRA platform requirements) */
+.deck-disabled-demo {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 260px;
+}
+.deck-disabled-btn {
+	display: inline-block;
+	padding: 0.9rem 2.5rem;
+	background-color: var(--deck-line);
+	color: var(--deck-muted);
+	font-family: "Syne", Arial, sans-serif;
+	font-weight: 700;
+	font-size: 1.1rem;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	border-radius: 6px;
+	cursor: not-allowed;
+	user-select: none;
+}
+.deck-disabled-cursor {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	margin-top: 4px;
+	margin-left: 40px;
+	font-size: 2.25rem;
+	color: var(--deck-ink);
+	-webkit-text-stroke: 2px #FFFFFF;
+	paint-order: stroke fill;
+	filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.25));
+	pointer-events: none;
 }
