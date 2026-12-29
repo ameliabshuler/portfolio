@@ -358,29 +358,84 @@ background-color: #EEAE0D;
 	gap: 36px;
 }
 .landing-card {
+	position: relative;
+	overflow: hidden;
+	isolation: isolate;
 	display: flex;
-	align-items: center;
-	justify-content: center;
+	flex-direction: column;
+	justify-content: space-between;
 	aspect-ratio: 1 / 1;
+	padding: 28px;
+	border-radius: 20px;
 	background-color: #FFF5E1;
 	color: black;
 	font-family: "Syne", Arial, sans-serif;
-	font-weight: 400;
-	font-size: clamp(1.75rem, 3.5vw, 3rem);
-	line-height: 1.3;
-	letter-spacing: 0.02em;
 	text-align: left;
-	transition: transform .2s ease, box-shadow .2s ease;
+	box-shadow: 0 0 0 #EEAE0D;
+	transition: transform .35s cubic-bezier(.2, .8, .2, 1.2), box-shadow .35s ease;
+	animation: landing-card-in .7s cubic-bezier(.2, .8, .2, 1) backwards;
 }
-.landing-card:hover {
+.landing-card:nth-child(2) { animation-delay: .12s; }
+.landing-card:nth-child(3) { animation-delay: .24s; }
+/* yellow fill that sweeps up on hover */
+.landing-card::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background-color: #EEAE0D;
+	transform: scaleY(0);
+	transform-origin: bottom;
+	transition: transform .45s cubic-bezier(.7, 0, .2, 1);
+}
+.landing-card-num {
+	font-size: 15px;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+}
+.landing-card-title {
+	font-family: "League Gothic", "Arial Narrow", sans-serif;
+	font-size: clamp(3rem, 5.2vw, 4.5rem);
+	line-height: 0.9;
+	text-transform: uppercase;
+	transition: transform .35s ease;
+}
+.landing-card-foot {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 16px;
+}
+.landing-card-tag {
+	font-size: 14px;
+	line-height: 1.4;
+	max-width: 14em;
+}
+.landing-card:hover,
+.landing-card:focus-visible {
 	color: black;
-	transform: translateY(-6px);
-	box-shadow: 0 6px 0 #EEAE0D;
+	text-decoration: none;
+	transform: translateY(-10px) rotate(-1.5deg);
+	box-shadow: 10px 10px 0 #FFF5E1;
+}
+.landing-card:hover::before,
+.landing-card:focus-visible::before { transform: scaleY(1); }
+.landing-card:hover .landing-card-title,
+.landing-card:focus-visible .landing-card-title { transform: translateX(6px); }
+.landing-card:focus-visible { outline: 3px solid #EEAE0D; outline-offset: 4px; }
+@keyframes landing-card-in {
+	from { opacity: 0; transform: translateY(40px); }
+	to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.landing-card,
+	.landing-card::before,
+	.landing-card-title { animation: none; transition: none; }
 }
 @media only screen and (max-width: 768px) {
 	.landing-nav { gap: 24px; padding: 32px 24px; flex-wrap: wrap; }
 	.landing-paths { grid-template-columns: 1fr; }
-	.landing-card { aspect-ratio: auto; padding: 48px 24px; }
+	.landing-card { aspect-ratio: auto; min-height: 240px; padding: 24px; }
 }
 
 /* ===== deck-style case study (licensing-platform.html) =====
